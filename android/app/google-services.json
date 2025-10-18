@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "609965907155",
+    "firebase_url": "https://querypoll-5546f-default-rtdb.firebaseio.com",
+    "project_id": "querypoll-5546f",
+    "storage_bucket": "querypoll-5546f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:609965907155:android:1e67f21c9f2aa2f3670826",
+        "android_client_info": {
+          "package_name": "com.example.querypoll"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDACK44rXsS5IQIHLSJyF8tr_XQi61tqAw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

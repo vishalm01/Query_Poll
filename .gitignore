@@ -1,0 +1,65 @@
+# Flutter/Dart/Pub related
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+coverage/
+
+# Android
+**/android/**/gradle-wrapper.jar
+**/android/.gradle/
+**/android/captures/
+**/android/local.properties
+**/android/app/release/
+**/android/key.properties
+
+# iOS
+**/ios/Flutter/.last_build_id
+**/ios/Pods/
+**/ios/.symlinks/
+**/ios/Flutter/Flutter.framework/
+**/ios/Flutter/Flutter.podspec
+**/ios/ServiceDefinitions.json
+**/ios/Runner/GeneratedPluginRegistrant.*
+
+# macOS
+**/macos/Flutter/ephemeral/
+**/macos/Pods/
+**/macos/Flutter/Flutter.podspec
+
+# Windows
+**/windows/flutter/ephemeral/
+
+# Web
+lib/generated_plugin_registrant.dart
+
+# IntelliJ / Android Studio
+*.iml
+.idea/
+.gradle/
+*.ipr
+*.iws
+.vscode/
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Linux
+**/linux/flutter/ephemeral/
+
+# Temporary files
+*.tmp
+*.log
+
+# Sensitive files
+*.keystore
+*.jks
+*.pem
+*.p12
+*.key
+*.cert
+
+# Generated files
+pubspec.lock
